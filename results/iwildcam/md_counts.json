@@ -1,0 +1,10 @@
+{
+  "below_threshold_or_missing": 25554,
+  "empty_images": 69469,
+  "additional_frames": 87097,
+  "eligible_sequences": 18991,
+  "sparse_sequences": 288,
+  "images": 201399,
+  "sequences": 36292,
+  "strata": 287
+}
