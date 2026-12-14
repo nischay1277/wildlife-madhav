@@ -3,7 +3,9 @@ import torch
 from torch import nn
 
 
-def circuit(z, t, topology="ring", encoding="Y", noise=0.0, readout=0.0):
+def circuit(
+    z, t, topology="ring", encoding="Y", noise=0.0, readout=0.0, rotate_basis=False
+):
     def error(i, p, duration):
         if noise:
             qml.DepolarizingChannel(p * noise, wires=i)
@@ -23,6 +25,11 @@ def circuit(z, t, topology="ring", encoding="Y", noise=0.0, readout=0.0):
             qml.CNOT(wires=[i, j])
             for wire in (i, j):
                 error(wire, 0.01, 300)
+    # Optional ablation only. A fixed rotation makes the last phase observable.
+    if rotate_basis:
+        for i in range(4):
+            qml.RY(torch.pi / 4, wires=i)
+            error(i, 0.001, 30)
     if readout:
         for i in range(4):
             qml.BitFlip(readout, wires=i)
@@ -42,7 +49,15 @@ mixed = qml.QNode(
 
 class Modulator(nn.Module):
     def __init__(
-        self, kind, k, c=2048, branch="both", topology="ring", encoding="Y", init=0.0
+        self,
+        kind,
+        k,
+        c=2048,
+        branch="both",
+        topology="ring",
+        encoding="Y",
+        init=0.0,
+        rotate_basis=False,
     ):
         super().__init__()
         self.kind, self.branch, self.topology, self.encoding = (
@@ -51,6 +66,7 @@ class Modulator(nn.Module):
             topology,
             encoding,
         )
+        self.rotate_basis = rotate_basis
         self.head = nn.Sequential(nn.LayerNorm(c), nn.Dropout(0.25), nn.Linear(c, k))
         if kind == "plain":
             return
@@ -100,7 +116,13 @@ class Modulator(nn.Module):
         if override is not None:
             e = override
         elif self.kind == "quantum":
-            p = exact(z, self.theta, self.topology, self.encoding).float()
+            p = exact(
+                z,
+                self.theta,
+                self.topology,
+                self.encoding,
+                rotate_basis=self.rotate_basis,
+            ).float()
             e = (
                 self.sign[torch.multinomial(p, shots, True)].mean(1)
                 if shots

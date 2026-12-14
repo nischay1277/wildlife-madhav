@@ -2,7 +2,9 @@
 
 A local implementation and **small real-image pilot** of the standard-split protocol in wildlife-madhav.docx. The central question is whether a four-qubit simulated gate improves selective prediction over a parameter-matched classical gate at six passes.
 
-Start with [observations](OBSERVATIONS.md) and [methods, diagrams and sample counts](METHODS.md).
+Start with the [updated study and conclusions](STUDY.md), [plain-language explanation](EXPLAINED.md) and [extension reproduction guide](REPRODUCE.md). The [original pilot](OBSERVATIONS.md) and its [method](METHODS.md) remain available to distinguish the two training protocols.
+
+The extension covers DINOv2-Small and Base, a detector-first pipeline, validation-fitted early stopping, one-pass prediction sets, a second wildlife sample, gate interventions and noise extrapolation. Browse the [comparison table](results/extension/comparison.csv), [paired comparisons](results/extension/paired.csv), and [per-image review decisions](results/extension/b_decisions.csv).
 
 ## Evidence
 
@@ -40,10 +42,10 @@ The run used CPU PyTorch 2.11.0, torchvision 0.26.0, PennyLane 0.40.0 and the ho
 
 To regenerate the source selection, run `python select_data.py` before fetching. To unfreeze the encoder after warm-up on this sample, use `python train.py --full` and `python evaluate.py --full`. The latter saves separate CSVs in results/full. Plotting, noise analysis and profiling target the frozen pilot.
 
-## Secondary benchmark
+## Original secondary metadata audit
 
-Run `python archive.py`, then `python secondary.py` and `python secondary.py --boxes`. HTTP range reads retrieve the ZIP index and two metadata files from [iWildCam 2022](https://lila.science/datasets/iwildcam-2022/). The audit selects the first qualifying nonempty frame by filename per sequence. It counts possible fold sizes for category and timestamp strata with at least one observation in every rounded fold. The optional detection filter uses the supplied MegaDetector v4 animal confidence ≥0.60. Counts include source taxonomy categories and do not represent validated animal-only species counts. No iWildCam images were scored.
+Run `python archive.py`, then `python secondary.py` and `python secondary.py --boxes`. HTTP range reads retrieve the ZIP index and two metadata files from [iWildCam 2022](https://lila.science/datasets/iwildcam-2022/). The audit selects the first qualifying nonempty frame by filename per sequence. It counts possible fold sizes for category and timestamp strata with at least one observation in every rounded fold. The optional detection filter uses the supplied MegaDetector v4 animal confidence ≥0.60. Counts include source taxonomy categories and do not represent validated animal-only species counts. The subsequent image experiment is documented in [the study](STUDY.md).
 
-## Remaining study work
+## Limits
 
-The full two-dataset study still requires a larger representative cohort, MegaDetector v5a crops and ambiguous triggers, verified infrared metadata, encoder fine-tuning, repeated ablations and noise sweeps, and independent confirmation of the operating threshold. Parameter matching does not guarantee identical compute. The pilot provides no evidence of hardware speedup.
+These are pilot cohorts. Larger-scale training, unseen cameras, verified IR labels, hardware experiments and replication of end-to-end fine-tuning remain open. No speedup or quantum advantage is established.

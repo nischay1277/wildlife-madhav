@@ -1,0 +1,3822 @@
+[
+  {
+    "path": "876e3952-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3023e8ee-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.163,
+      0.498,
+      0.077,
+      0.103
+    ]
+  },
+  {
+    "path": "947d8df0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "95d67b76-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.001,
+      0.675,
+      0.165,
+      0.303
+    ]
+  },
+  {
+    "path": "8a0726e2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30222a5e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.301,
+      0.473,
+      0.083,
+      0.154
+    ]
+  },
+  {
+    "path": "87952936-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302b17c2-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.13,
+      0.031,
+      0.572,
+      0.947
+    ]
+  },
+  {
+    "path": "868f4300-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fffc220-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.894,
+      0.519,
+      0.067,
+      0.139
+    ]
+  },
+  {
+    "path": "966086d6-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30219a1c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.354,
+      0.475,
+      0.118,
+      0.19
+    ]
+  },
+  {
+    "path": "8871940c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302e5cf2-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.242,
+      0.528,
+      0.058,
+      0.078
+    ]
+  },
+  {
+    "path": "8c59631a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3027a998-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.176,
+      0.47,
+      0.08,
+      0.127
+    ]
+  },
+  {
+    "path": "965a13d2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3027f222-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.166,
+      0.487,
+      0.079,
+      0.118
+    ]
+  },
+  {
+    "path": "925a5706-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3029bfc6-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.918,
+      0.458,
+      0.082,
+      0.161
+    ]
+  },
+  {
+    "path": "8edbfa9e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3027b3ca-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.995,
+    "box": [
+      0.262,
+      0.44,
+      0.135,
+      0.158
+    ]
+  },
+  {
+    "path": "8bd254ba-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3001fa5e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.246,
+      0.423,
+      0.144,
+      0.244
+    ]
+  },
+  {
+    "path": "955d4bf2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302f0378-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.452,
+      0.486,
+      0.061,
+      0.129
+    ]
+  },
+  {
+    "path": "922cc6c4-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fff04a2-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.733,
+      0.516,
+      0.068,
+      0.106
+    ]
+  },
+  {
+    "path": "912f0bba-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3002adc8-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.371,
+      0.231,
+      0.268,
+      0.59
+    ]
+  },
+  {
+    "path": "8e222858-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30219684-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.123,
+      0.48,
+      0.097,
+      0.146
+    ]
+  },
+  {
+    "path": "8dd8366c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30274282-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.184,
+      0.388,
+      0.077,
+      0.241
+    ]
+  },
+  {
+    "path": "9414374c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302e5e5a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.254,
+      0.518,
+      0.067,
+      0.104
+    ]
+  },
+  {
+    "path": "8af15942-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffe974c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.397,
+      0.407,
+      0.086,
+      0.148
+    ]
+  },
+  {
+    "path": "9114f2f2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3023efb0-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.417,
+      0.515,
+      0.041,
+      0.109
+    ]
+  },
+  {
+    "path": "9745b51c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30007f9e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.359,
+      0.428,
+      0.092,
+      0.15
+    ]
+  },
+  {
+    "path": "8ed2d27a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30250a08-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.44,
+      0.474,
+      0.063,
+      0.128
+    ]
+  },
+  {
+    "path": "8f530ef4-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fffc798-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.704,
+      0.517,
+      0.073,
+      0.131
+    ]
+  },
+  {
+    "path": "94b8ccda-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3028aa1e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.998,
+    "box": [
+      0.365,
+      0.338,
+      0.174,
+      0.643
+    ]
+  },
+  {
+    "path": "8f4c885e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3001617a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.238,
+      0.488,
+      0.067,
+      0.137
+    ]
+  },
+  {
+    "path": "9336ae4a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30023762-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.468,
+      0.448,
+      0.079,
+      0.1
+    ]
+  },
+  {
+    "path": "924d1668-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302a5d28-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.192,
+      0.471,
+      0.094,
+      0.16
+    ]
+  },
+  {
+    "path": "901f8aa6-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302a0fda-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.56,
+      0.527,
+      0.097,
+      0.113
+    ]
+  },
+  {
+    "path": "919450d8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "938ac7d2-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.107,
+      0.282,
+      0.561,
+      0.529
+    ]
+  },
+  {
+    "path": "86dbb7f8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30221c44-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.289,
+      0.518,
+      0.054,
+      0.074
+    ]
+  },
+  {
+    "path": "911ae93c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3027b014-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.998,
+    "box": [
+      0.596,
+      0.428,
+      0.281,
+      0.359
+    ]
+  },
+  {
+    "path": "953ce952-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30221bb8-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.266,
+      0.487,
+      0.069,
+      0.126
+    ]
+  },
+  {
+    "path": "9642b8a4-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fffbf5a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.198,
+      0.466,
+      0.093,
+      0.146
+    ]
+  },
+  {
+    "path": "8910f416-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3027b6cc-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.628,
+      0.351,
+      0.368,
+      0.62
+    ]
+  },
+  {
+    "path": "906fa73e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30275c9a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.736,
+      0.502,
+      0.09,
+      0.147
+    ]
+  },
+  {
+    "path": "8a6f6cfc-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3027ec32-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.675,
+      0.512,
+      0.074,
+      0.136
+    ]
+  },
+  {
+    "path": "87970d14-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302d7aa8-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.827,
+      0.359,
+      0.172,
+      0.299
+    ]
+  },
+  {
+    "path": "98d85e70-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30278440-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.34,
+      0.511,
+      0.055,
+      0.079
+    ]
+  },
+  {
+    "path": "86a6870e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3023f78a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.361,
+      0.435,
+      0.045,
+      0.099
+    ]
+  },
+  {
+    "path": "8a82ebba-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302b9800-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.606,
+      0.498,
+      0.088,
+      0.15
+    ]
+  },
+  {
+    "path": "9805c712-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9805c8e8-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.329,
+      0.484,
+      0.226,
+      0.217
+    ]
+  },
+  {
+    "path": "97298a4a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffe7d34-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.991,
+    "box": [
+      0.86,
+      0.554,
+      0.14,
+      0.433
+    ]
+  },
+  {
+    "path": "8de46720-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3022aab0-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.998,
+    "box": [
+      0,
+      0.019,
+      1.0,
+      0.952
+    ]
+  },
+  {
+    "path": "901ea712-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3025bc96-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.47,
+      0.028,
+      0.53,
+      0.883
+    ]
+  },
+  {
+    "path": "86d241a0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "96c8a3d8-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.521,
+      0.285,
+      0.12,
+      0.301
+    ]
+  },
+  {
+    "path": "9457d38a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffe7dc0-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.476,
+      0.452,
+      0.524,
+      0.525
+    ]
+  },
+  {
+    "path": "881aa1e2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "96e41c58-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.998,
+    "box": [
+      0,
+      0.394,
+      0.041,
+      0.229
+    ]
+  },
+  {
+    "path": "8e071d1a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "91c6818e-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.472,
+      0.495,
+      0.528,
+      0.492
+    ]
+  },
+  {
+    "path": "89112dbe-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9335a450-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.995,
+    "box": [
+      0.782,
+      0.559,
+      0.163,
+      0.199
+    ]
+  },
+  {
+    "path": "88449a88-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30243d76-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.311,
+      0.338,
+      0.228,
+      0.357
+    ]
+  },
+  {
+    "path": "87c2ea92-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302c473c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.589,
+      0.303,
+      0.282,
+      0.579
+    ]
+  },
+  {
+    "path": "8f0f83b4-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3027ffb0-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.984,
+    "box": [
+      0.001,
+      0.156,
+      0.209,
+      0.812
+    ]
+  },
+  {
+    "path": "988636d6-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "988638a2-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.997,
+    "box": [
+      0.735,
+      0.57,
+      0.153,
+      0.15
+    ]
+  },
+  {
+    "path": "8f2ef17c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "8f2ef384-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.357,
+      0.44,
+      0.09,
+      0.116
+    ]
+  },
+  {
+    "path": "99050286-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "99050402-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.293,
+      0.404,
+      0.163,
+      0.285
+    ]
+  },
+  {
+    "path": "8acc9a9e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "95cdadf2-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.391,
+      0.461,
+      0.159,
+      0.151
+    ]
+  },
+  {
+    "path": "89a42f4c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3025bc1e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.652,
+      0.054,
+      0.346,
+      0.92
+    ]
+  },
+  {
+    "path": "956d089e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30208fdc-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.0,
+      0.029,
+      0.318,
+      0.88
+    ]
+  },
+  {
+    "path": "8f87218a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30295d38-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.27,
+      0.031,
+      0.206,
+      0.461
+    ]
+  },
+  {
+    "path": "90594cf0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3022a93e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.38,
+      0.024,
+      0.425,
+      0.959
+    ]
+  },
+  {
+    "path": "95ae5916-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffd553a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.178,
+      0.239,
+      0.408,
+      0.746
+    ]
+  },
+  {
+    "path": "891dc89e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302090c2-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0,
+      0.022,
+      0.47,
+      0.93
+    ]
+  },
+  {
+    "path": "8c35dcb0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "98c78186-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.996,
+    "box": [
+      0.001,
+      0.024,
+      0.067,
+      0.34
+    ]
+  },
+  {
+    "path": "87fc3ae0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302db3ce-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.742,
+      0.539,
+      0.145,
+      0.152
+    ]
+  },
+  {
+    "path": "903d8bbe-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9219b4ee-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.607,
+      0.493,
+      0.256,
+      0.219
+    ]
+  },
+  {
+    "path": "92bf42ba-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "97fd38ae-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.002,
+      0.024,
+      0.673,
+      0.962
+    ]
+  },
+  {
+    "path": "8d731e58-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3030073c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.376,
+      0.364,
+      0.326,
+      0.526
+    ]
+  },
+  {
+    "path": "94d9a0cc-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3027fe98-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.769,
+      0.309,
+      0.223,
+      0.39
+    ]
+  },
+  {
+    "path": "8ca53baa-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "8ca53d76-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.084,
+      0.444,
+      0.475,
+      0.386
+    ]
+  },
+  {
+    "path": "922b6838-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30300638-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.577,
+      0.258,
+      0.407,
+      0.711
+    ]
+  },
+  {
+    "path": "8d7c2c00-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3027fe0c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.555,
+      0.035,
+      0.442,
+      0.773
+    ]
+  },
+  {
+    "path": "8b51ebe0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3026e288-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.097,
+      0.166,
+      0.389,
+      0.43
+    ]
+  },
+  {
+    "path": "8ff4c71c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9872e00e-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.436,
+      0.018,
+      0.216,
+      0.71
+    ]
+  },
+  {
+    "path": "8ab5fca8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3022a9c0-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.998,
+    "box": [
+      0.739,
+      0.025,
+      0.26,
+      0.951
+    ]
+  },
+  {
+    "path": "8a608624-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "97a6eada-21bc-11ea-a13a-137349068a90",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.809,
+      0.49,
+      0.055,
+      0.157
+    ]
+  },
+  {
+    "path": "8f459a44-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30300534-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.417,
+      0.37,
+      0.583,
+      0.602
+    ]
+  },
+  {
+    "path": "8be9f7e6-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3022a83a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.601,
+      0.168,
+      0.39,
+      0.756
+    ]
+  },
+  {
+    "path": "869a7144-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3001da38-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.485,
+      0.415,
+      0.266,
+      0.339
+    ]
+  },
+  {
+    "path": "94f5fe84-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30268fd6-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.221,
+      0.258,
+      0.524,
+      0.715
+    ]
+  },
+  {
+    "path": "8b38e74e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3022a8bc-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "aepyceros melampus",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.578,
+      0.029,
+      0.421,
+      0.947
+    ]
+  },
+  {
+    "path": "917fe65c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "917fe7ce-21bc-11ea-a13a-137349068a90",
+    "label": "ambiguous",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.427,
+    "box": [
+      0.42,
+      0.345,
+      0.067,
+      0.091
+    ]
+  },
+  {
+    "path": "90ccfae2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "943373aa-21bc-11ea-a13a-137349068a90",
+    "label": "ambiguous",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.124,
+    "box": [
+      0.411,
+      0.46,
+      0.043,
+      0.044
+    ]
+  },
+  {
+    "path": "90ac2dd0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "99073740-21bc-11ea-a13a-137349068a90",
+    "label": "ambiguous",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.312,
+    "box": [
+      0.389,
+      0.432,
+      0.017,
+      0.027
+    ]
+  },
+  {
+    "path": "8d7bb82e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302ac6e6-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "ambiguous",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.374,
+    "box": [
+      0.646,
+      0.636,
+      0.039,
+      0.019
+    ]
+  },
+  {
+    "path": "947f787c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302d7a26-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "ambiguous",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.155,
+    "box": [
+      0.0,
+      0.528,
+      0.034,
+      0.098
+    ]
+  },
+  {
+    "path": "886728be-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "8fc34368-21bc-11ea-a13a-137349068a90",
+    "label": "ambiguous",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.211,
+    "box": [
+      0.91,
+      0.615,
+      0.026,
+      0.019
+    ]
+  },
+  {
+    "path": "90681eba-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "938a6efe-21bc-11ea-a13a-137349068a90",
+    "label": "ambiguous",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.147,
+    "box": [
+      0.075,
+      0.494,
+      0.023,
+      0.044
+    ]
+  },
+  {
+    "path": "8f9d1e18-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9256d4be-21bc-11ea-a13a-137349068a90",
+    "label": "ambiguous",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.592,
+    "box": [
+      0.326,
+      0.372,
+      0.045,
+      0.077
+    ]
+  },
+  {
+    "path": "8b1a593c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "8b1a5aea-21bc-11ea-a13a-137349068a90",
+    "label": "ambiguous",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.263,
+    "box": [
+      0.252,
+      0.635,
+      0.169,
+      0.171
+    ]
+  },
+  {
+    "path": "88ec9f58-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302ac4de-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "ambiguous",
+    "source": "aepyceros melampus",
+    "light": "day",
+    "confidence": 0.348,
+    "box": [
+      0.646,
+      0.637,
+      0.04,
+      0.017
+    ]
+  },
+  {
+    "path": "962d318c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30204842-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "ambiguous",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.326,
+    "box": [
+      0.129,
+      0.447,
+      0.196,
+      0.125
+    ]
+  },
+  {
+    "path": "930c3a34-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3021ebe8-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "ambiguous",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.209,
+    "box": [
+      0.094,
+      0.321,
+      0.906,
+      0.656
+    ]
+  },
+  {
+    "path": "88737542-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "95072d26-21bc-11ea-a13a-137349068a90",
+    "label": "ambiguous",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.269,
+    "box": [
+      0.163,
+      0.386,
+      0.236,
+      0.268
+    ]
+  },
+  {
+    "path": "8c4f0816-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9897a52e-21bc-11ea-a13a-137349068a90",
+    "label": "ambiguous",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.292,
+    "box": [
+      0.45,
+      0.435,
+      0.113,
+      0.114
+    ]
+  },
+  {
+    "path": "94341a6c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3020f292-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "ambiguous",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.225,
+    "box": [
+      0.973,
+      0.423,
+      0.027,
+      0.181
+    ]
+  },
+  {
+    "path": "99501e92-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9950205e-21bc-11ea-a13a-137349068a90",
+    "label": "ambiguous",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.441,
+    "box": [
+      0.966,
+      0.823,
+      0.034,
+      0.141
+    ]
+  },
+  {
+    "path": "90bbfb52-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3025821c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "ambiguous",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.116,
+    "box": [
+      0.517,
+      0.538,
+      0.049,
+      0.051
+    ]
+  },
+  {
+    "path": "967ae68e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "967ae86e-21bc-11ea-a13a-137349068a90",
+    "label": "ambiguous",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.556,
+    "box": [
+      0.942,
+      0.865,
+      0.057,
+      0.108
+    ]
+  },
+  {
+    "path": "8ea1086c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "920c5222-21bc-11ea-a13a-137349068a90",
+    "label": "ambiguous",
+    "source": "aepyceros melampus",
+    "light": "night",
+    "confidence": 0.464,
+    "box": [
+      0.248,
+      0.104,
+      0.152,
+      0.147
+    ]
+  },
+  {
+    "path": "8ead3a74-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "96988a04-21bc-11ea-a13a-137349068a90",
+    "label": "ambiguous",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.118,
+    "box": [
+      0.86,
+      0.423,
+      0.129,
+      0.272
+    ]
+  },
+  {
+    "path": "91f9e074-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "91f9e24a-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "day",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "903364b8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9806b456-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "day",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "91ce6142-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "948b1f10-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "day",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "953c14be-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "953c1676-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "day",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "97376fca-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3026f7f0-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "empty",
+    "source": "empty",
+    "light": "day",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "95402432-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffed630-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "empty",
+    "source": "empty",
+    "light": "day",
+    "confidence": -0.785,
+    "box": null
+  },
+  {
+    "path": "8e5f5250-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3025fb2a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "empty",
+    "source": "empty",
+    "light": "day",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "8a50b99c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302a1e26-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "empty",
+    "source": "empty",
+    "light": "day",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "86cc17da-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9914cce8-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "day",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "89efc9e8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "97e3c676-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "day",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "92431c58-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "97c3a44a-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "night",
+    "confidence": 0.294,
+    "box": null
+  },
+  {
+    "path": "86beb64e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "95431e44-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "night",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "8ce091d2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "8ce0938a-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "night",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "908ce1aa-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "960916da-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "night",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "8ab24f7c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "301ddfa8-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "empty",
+    "source": "empty",
+    "light": "night",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "94b81ad8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "986ecb22-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "night",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "91eed3d2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "945d52f6-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "night",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "9227f176-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9227f31a-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "night",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "8fc327f2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "8fc329c8-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "night",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "93ac0e56-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "93ac0ffa-21bc-11ea-a13a-137349068a90",
+    "label": "empty",
+    "source": "empty",
+    "light": "night",
+    "confidence": 0,
+    "box": null
+  },
+  {
+    "path": "86f72bb4-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "91797dda-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.632,
+      0.547,
+      0.143,
+      0.152
+    ]
+  },
+  {
+    "path": "947d37a6-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "94f01e88-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.213,
+      0.422,
+      0.135,
+      0.186
+    ]
+  },
+  {
+    "path": "975cdbf2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3000ae10-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.548,
+      0.377,
+      0.413,
+      0.288
+    ]
+  },
+  {
+    "path": "87d77e6c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3024d704-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.998,
+    "box": [
+      0,
+      0.554,
+      0.102,
+      0.13
+    ]
+  },
+  {
+    "path": "8b129fa8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3000ad8e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0,
+      0.217,
+      0.477,
+      0.44
+    ]
+  },
+  {
+    "path": "8b811b22-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fffda58-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.53,
+      0.074,
+      0.466,
+      0.697
+    ]
+  },
+  {
+    "path": "9214d000-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "95e57cf2-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.104,
+      0.164,
+      0.889,
+      0.823
+    ]
+  },
+  {
+    "path": "923e86e8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffdef90-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.462,
+      0.54,
+      0.233,
+      0.276
+    ]
+  },
+  {
+    "path": "92ae5824-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30241b34-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.004,
+      0.478,
+      0.118,
+      0.14
+    ]
+  },
+  {
+    "path": "8b4c3614-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30291508-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.888,
+      0.505,
+      0.112,
+      0.152
+    ]
+  },
+  {
+    "path": "86bce8aa-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffdef0e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.44,
+      0.444,
+      0.208,
+      0.376
+    ]
+  },
+  {
+    "path": "90c9d344-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30231e82-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.666,
+      0.335,
+      0.332,
+      0.352
+    ]
+  },
+  {
+    "path": "8b3822f0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "98e21906-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.449,
+      0.556,
+      0.124,
+      0.125
+    ]
+  },
+  {
+    "path": "8af9e60c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fffd65c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.243,
+      0.024,
+      0.757,
+      0.895
+    ]
+  },
+  {
+    "path": "8cdfd620-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fff4674-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.005,
+      0.014,
+      0.553,
+      0.962
+    ]
+  },
+  {
+    "path": "92aab7a0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "980fe6b6-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.508,
+      0.376,
+      0.315,
+      0.296
+    ]
+  },
+  {
+    "path": "8cee1d2a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30025be8-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.474,
+      0.462,
+      0.262,
+      0.256
+    ]
+  },
+  {
+    "path": "8edadfd8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fffd850-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.007,
+      0.023,
+      0.653,
+      0.946
+    ]
+  },
+  {
+    "path": "96828eac-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "96829064-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.484,
+      0.521,
+      0.153,
+      0.166
+    ]
+  },
+  {
+    "path": "8b6d4a66-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "8fe411f6-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.996,
+    "box": [
+      0.75,
+      0.196,
+      0.247,
+      0.799
+    ]
+  },
+  {
+    "path": "89a663b6-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fff4250-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.987,
+    "box": [
+      0.582,
+      0.645,
+      0.062,
+      0.128
+    ]
+  },
+  {
+    "path": "91005f86-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "983542d0-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.768,
+    "box": [
+      0.471,
+      0.434,
+      0.07,
+      0.073
+    ]
+  },
+  {
+    "path": "98d9b9a0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30231e00-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.644,
+      0.258,
+      0.356,
+      0.486
+    ]
+  },
+  {
+    "path": "8975eede-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "93a4ee6e-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.425,
+      0.087,
+      0.398,
+      0.814
+    ]
+  },
+  {
+    "path": "967074ce-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302d1806-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.998,
+    "box": [
+      0.248,
+      0.343,
+      0.108,
+      0.17
+    ]
+  },
+  {
+    "path": "90fabc70-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9886830c-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.859,
+    "box": [
+      0.646,
+      0.416,
+      0.146,
+      0.102
+    ]
+  },
+  {
+    "path": "8749d576-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3024d998-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.728,
+      0.563,
+      0.124,
+      0.091
+    ]
+  },
+  {
+    "path": "98fd7570-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30241bac-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.35,
+      0.469,
+      0.101,
+      0.144
+    ]
+  },
+  {
+    "path": "904792ee-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "90479474-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.446,
+      0.442,
+      0.106,
+      0.094
+    ]
+  },
+  {
+    "path": "8c337056-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "933938e0-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.993,
+    "box": [
+      0.554,
+      0.646,
+      0.032,
+      0.065
+    ]
+  },
+  {
+    "path": "9352dade-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30025c6a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.299,
+      0.547,
+      0.236,
+      0.207
+    ]
+  },
+  {
+    "path": "9749076c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3024da10-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.275,
+      0.57,
+      0.111,
+      0.098
+    ]
+  },
+  {
+    "path": "8a5b1d2e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fffd21a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.168,
+      0.482,
+      0.224,
+      0.323
+    ]
+  },
+  {
+    "path": "8b37418c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fffd562-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.004,
+      0.021,
+      0.996,
+      0.95
+    ]
+  },
+  {
+    "path": "967aae76-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3027437c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.997,
+    "box": [
+      0.522,
+      0.381,
+      0.111,
+      0.319
+    ]
+  },
+  {
+    "path": "9593e4e6-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302a6b60-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.107,
+      0.359,
+      0.169,
+      0.608
+    ]
+  },
+  {
+    "path": "96993ff8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "969941c4-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.998,
+    "box": [
+      0.418,
+      0.448,
+      0.184,
+      0.201
+    ]
+  },
+  {
+    "path": "96f6e4a0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302741f6-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.122,
+      0.399,
+      0.145,
+      0.279
+    ]
+  },
+  {
+    "path": "8c2b7fd6-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302d1784-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.201,
+      0.376,
+      0.194,
+      0.195
+    ]
+  },
+  {
+    "path": "91c338e4-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302c7b12-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0,
+      0.556,
+      0.083,
+      0.185
+    ]
+  },
+  {
+    "path": "86864f2a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30204914-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.444,
+      0.426,
+      0.135,
+      0.177
+    ]
+  },
+  {
+    "path": "93d21790-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fffb9c4-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.989,
+    "box": [
+      0.741,
+      0.34,
+      0.254,
+      0.399
+    ]
+  },
+  {
+    "path": "96e903ee-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "991cbe76-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.993,
+    "box": [
+      0,
+      0.014,
+      0.978,
+      0.95
+    ]
+  },
+  {
+    "path": "8871562c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302d857a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.115,
+      0.415,
+      0.243,
+      0.466
+    ]
+  },
+  {
+    "path": "8e789ef4-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffe3eaa-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.519,
+      0.335,
+      0.304,
+      0.331
+    ]
+  },
+  {
+    "path": "988b8f1e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30289506-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0,
+      0.166,
+      0.155,
+      0.801
+    ]
+  },
+  {
+    "path": "878ee328-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3027bcda-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.477,
+      0.017,
+      0.523,
+      0.801
+    ]
+  },
+  {
+    "path": "9863815e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3028957e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.065,
+      0.265,
+      0.385,
+      0.418
+    ]
+  },
+  {
+    "path": "9569e90c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30289484-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.004,
+      0.021,
+      0.818,
+      0.959
+    ]
+  },
+  {
+    "path": "9111fec6-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3020eda6-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.992,
+    "box": [
+      0.001,
+      0.344,
+      0.046,
+      0.292
+    ]
+  },
+  {
+    "path": "8a85acc4-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30229638-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.965,
+    "box": [
+      0.962,
+      0.735,
+      0.038,
+      0.159
+    ]
+  },
+  {
+    "path": "979e9452-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fffde9a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.356,
+      0.255,
+      0.395,
+      0.608
+    ]
+  },
+  {
+    "path": "96d55916-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "97b97164-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.691,
+      0.335,
+      0.308,
+      0.325
+    ]
+  },
+  {
+    "path": "985cf302-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3020f1a2-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.536,
+      0.304,
+      0.235,
+      0.345
+    ]
+  },
+  {
+    "path": "8cd825b0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2fffb956-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.282,
+      0.136,
+      0.432,
+      0.682
+    ]
+  },
+  {
+    "path": "8b6c6dee-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302702ea-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.996,
+    "box": [
+      0.169,
+      0.593,
+      0.149,
+      0.14
+    ]
+  },
+  {
+    "path": "892f9542-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffdfdaa-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0,
+      0.06,
+      0.283,
+      0.906
+    ]
+  },
+  {
+    "path": "957eece4-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "957eee42-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.992,
+    "box": [
+      0.456,
+      0.498,
+      0.188,
+      0.122
+    ]
+  },
+  {
+    "path": "86893276-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "991d2046-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.987,
+    "box": [
+      0.279,
+      0.35,
+      0.122,
+      0.239
+    ]
+  },
+  {
+    "path": "9904a7d2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9904a94e-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.998,
+    "box": [
+      0.709,
+      0.554,
+      0.289,
+      0.348
+    ]
+  },
+  {
+    "path": "90b01378-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302f7c4a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.127,
+      0.413,
+      0.543,
+      0.563
+    ]
+  },
+  {
+    "path": "8e6b5604-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302d8502-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.998,
+    "box": [
+      0.26,
+      0.396,
+      0.152,
+      0.232
+    ]
+  },
+  {
+    "path": "94988f6a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "949890fa-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0,
+      0.294,
+      0.294,
+      0.688
+    ]
+  },
+  {
+    "path": "8e3ee8d0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302c75ae-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.675,
+      0.462,
+      0.124,
+      0.156
+    ]
+  },
+  {
+    "path": "90c17334-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3023a7bc-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.635,
+      0.312,
+      0.365,
+      0.378
+    ]
+  },
+  {
+    "path": "960c7c58-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "97c7d18c-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.121,
+      0.264,
+      0.63,
+      0.528
+    ]
+  },
+  {
+    "path": "92ba1998-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "93d7c9ba-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.996,
+    "box": [
+      0.522,
+      0.398,
+      0.126,
+      0.193
+    ]
+  },
+  {
+    "path": "988eba4a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "988ebbd0-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.553,
+      0.316,
+      0.106,
+      0.188
+    ]
+  },
+  {
+    "path": "920b8eb4-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302cc9c8-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.998,
+    "box": [
+      0.6,
+      0.416,
+      0.165,
+      0.177
+    ]
+  },
+  {
+    "path": "99046ec0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3001c674-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.987,
+    "box": [
+      0.427,
+      0.656,
+      0.108,
+      0.102
+    ]
+  },
+  {
+    "path": "993286f2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3023328c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.998,
+    "box": [
+      0,
+      0.506,
+      0.235,
+      0.383
+    ]
+  },
+  {
+    "path": "9394a946-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302f7ea2-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.273,
+      0.486,
+      0.302,
+      0.485
+    ]
+  },
+  {
+    "path": "92609d14-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302f7d4e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.461,
+      0.4,
+      0.307,
+      0.563
+    ]
+  },
+  {
+    "path": "8de40816-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302c617c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.115,
+      0.342,
+      0.284,
+      0.317
+    ]
+  },
+  {
+    "path": "8e1e708c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9004f042-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0,
+      0.18,
+      0.696,
+      0.758
+    ]
+  },
+  {
+    "path": "8888fe94-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30028ea6-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.304,
+      0.321,
+      0.257,
+      0.309
+    ]
+  },
+  {
+    "path": "95dc5fc8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "987cc1dc-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.192,
+      0.439,
+      0.623,
+      0.533
+    ]
+  },
+  {
+    "path": "8b28869c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "98022f3a-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.997,
+    "box": [
+      0.006,
+      0.444,
+      0.307,
+      0.326
+    ]
+  },
+  {
+    "path": "8fdc7d88-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "9714f710-21bc-11ea-a13a-137349068a90",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.998,
+    "box": [
+      0.439,
+      0.42,
+      0.266,
+      0.255
+    ]
+  },
+  {
+    "path": "990f4d72-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302c763a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "equus quagga",
+    "source": "equus quagga",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.638,
+      0.423,
+      0.112,
+      0.185
+    ]
+  },
+  {
+    "path": "936a4e9e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffe47ba-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.228,
+      0.42,
+      0.073,
+      0.168
+    ]
+  },
+  {
+    "path": "8e42c55e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30016698-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.727,
+      0.502,
+      0.086,
+      0.118
+    ]
+  },
+  {
+    "path": "87890692-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3002d208-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.998,
+    "box": [
+      0.45,
+      0.443,
+      0.137,
+      0.162
+    ]
+  },
+  {
+    "path": "985f84c8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffe472e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.178,
+      0.415,
+      0.09,
+      0.177
+    ]
+  },
+  {
+    "path": "92fd672a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3025c1f0-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.612,
+      0.358,
+      0.155,
+      0.302
+    ]
+  },
+  {
+    "path": "8e9b393c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "929cbdb2-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.998,
+    "box": [
+      0.335,
+      0.392,
+      0.159,
+      0.238
+    ]
+  },
+  {
+    "path": "919ab612-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30222d2e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.575,
+      0.42,
+      0.111,
+      0.209
+    ]
+  },
+  {
+    "path": "922e0b2e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffe48aa-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.235,
+      0.344,
+      0.197,
+      0.299
+    ]
+  },
+  {
+    "path": "8bba9096-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "952f6520-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.993,
+    "box": [
+      0.215,
+      0.797,
+      0.121,
+      0.081
+    ]
+  },
+  {
+    "path": "96c344c4-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "97691dfe-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0,
+      0.02,
+      0.329,
+      0.949
+    ]
+  },
+  {
+    "path": "96de3ad6-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3001630a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.296,
+      0.488,
+      0.092,
+      0.138
+    ]
+  },
+  {
+    "path": "8f10fde8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302b70dc-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.518,
+      0.4,
+      0.053,
+      0.179
+    ]
+  },
+  {
+    "path": "93090378-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3023f122-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.387,
+      0.386,
+      0.169,
+      0.244
+    ]
+  },
+  {
+    "path": "8fe8a022-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302b715e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.509,
+      0.406,
+      0.056,
+      0.166
+    ]
+  },
+  {
+    "path": "8a6c9aea-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "97fce7a0-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.998,
+    "box": [
+      0.398,
+      0.435,
+      0.107,
+      0.083
+    ]
+  },
+  {
+    "path": "8891233a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "98c7d244-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.224,
+      0.02,
+      0.541,
+      0.965
+    ]
+  },
+  {
+    "path": "8c3d125a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffe4922-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.681,
+      0.294,
+      0.31,
+      0.331
+    ]
+  },
+  {
+    "path": "90ca1b7e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30214314-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.245,
+      0.384,
+      0.172,
+      0.222
+    ]
+  },
+  {
+    "path": "8ae3bfc6-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302adf0a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.184,
+      0.479,
+      0.068,
+      0.153
+    ]
+  },
+  {
+    "path": "983c7cd0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302108cc-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.994,
+    "box": [
+      0.639,
+      0.593,
+      0.28,
+      0.202
+    ]
+  },
+  {
+    "path": "8f5f803a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "97a0d47e-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.736,
+      0.288,
+      0.262,
+      0.476
+    ]
+  },
+  {
+    "path": "8767040c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302d5870-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.998,
+    "box": [
+      0.185,
+      0.585,
+      0.145,
+      0.159
+    ]
+  },
+  {
+    "path": "89dddc88-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302d8778-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.463,
+      0.446,
+      0.117,
+      0.181
+    ]
+  },
+  {
+    "path": "8f2c4d0a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "300012ca-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.998,
+    "box": [
+      0,
+      0.56,
+      0.047,
+      0.28
+    ]
+  },
+  {
+    "path": "8d7a96ba-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302ad9ba-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.235,
+      0.485,
+      0.059,
+      0.135
+    ]
+  },
+  {
+    "path": "97112072-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302adf96-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.032,
+      0.486,
+      0.05,
+      0.137
+    ]
+  },
+  {
+    "path": "9038dc54-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3028a0c8-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.998,
+    "box": [
+      0,
+      0.31,
+      0.077,
+      0.161
+    ]
+  },
+  {
+    "path": "95d42218-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3020788a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.998,
+    "box": [
+      0.656,
+      0.383,
+      0.085,
+      0.128
+    ]
+  },
+  {
+    "path": "93743850-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "94885f14-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.841,
+      0.522,
+      0.159,
+      0.292
+    ]
+  },
+  {
+    "path": "8e3beb94-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302b1632-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.25,
+      0.403,
+      0.066,
+      0.17
+    ]
+  },
+  {
+    "path": "929b909a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3028a2e4-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.756,
+      0.356,
+      0.18,
+      0.233
+    ]
+  },
+  {
+    "path": "97b3b36e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3001ba76-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.265,
+      0.387,
+      0.183,
+      0.281
+    ]
+  },
+  {
+    "path": "8c4c72d6-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302eb86e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.692,
+      0.3,
+      0.308,
+      0.362
+    ]
+  },
+  {
+    "path": "9932390e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "99323aee-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.225,
+      0.378,
+      0.4,
+      0.622
+    ]
+  },
+  {
+    "path": "8f2aa22a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3029e4a6-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.63,
+      0.427,
+      0.044,
+      0.128
+    ]
+  },
+  {
+    "path": "8910441c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302d8908-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.22,
+      0.381,
+      0.208,
+      0.25
+    ]
+  },
+  {
+    "path": "88b01c18-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30016490-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.177,
+      0.516,
+      0.037,
+      0.076
+    ]
+  },
+  {
+    "path": "908a0d7c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "97eeeeac-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.998,
+    "box": [
+      0.066,
+      0.374,
+      0.05,
+      0.101
+    ]
+  },
+  {
+    "path": "8c5cce92-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302d8af2-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.244,
+      0.163,
+      0.4,
+      0.52
+    ]
+  },
+  {
+    "path": "995659c4-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302ad58c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "day",
+    "confidence": 0.999,
+    "box": [
+      0.293,
+      0.493,
+      0.08,
+      0.137
+    ]
+  },
+  {
+    "path": "92233b4a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302433a8-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.429,
+      0.029,
+      0.391,
+      0.638
+    ]
+  },
+  {
+    "path": "86e20a68-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "986b86c4-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.995,
+    "box": [
+      0.071,
+      0.222,
+      0.503,
+      0.451
+    ]
+  },
+  {
+    "path": "8708c20c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "938e49de-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.002,
+      0.017,
+      0.82,
+      0.97
+    ]
+  },
+  {
+    "path": "88ba03d6-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3022e8fe-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.998,
+    "box": [
+      0.009,
+      0.019,
+      0.501,
+      0.898
+    ]
+  },
+  {
+    "path": "8a2a822c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "98b98e78-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.977,
+    "box": [
+      0,
+      0.443,
+      0.096,
+      0.364
+    ]
+  },
+  {
+    "path": "891f78ce-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302ba28c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.998,
+    "box": [
+      0.258,
+      0.298,
+      0.132,
+      0.34
+    ]
+  },
+  {
+    "path": "8b939dd8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "97fb2082-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.007,
+      0.027,
+      0.984,
+      0.971
+    ]
+  },
+  {
+    "path": "970a874e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302ba64c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.544,
+      0.414,
+      0.054,
+      0.179
+    ]
+  },
+  {
+    "path": "9295b472-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30294258-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.449,
+      0.212,
+      0.495,
+      0.398
+    ]
+  },
+  {
+    "path": "903e620a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302ba41c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.997,
+    "box": [
+      0.017,
+      0.302,
+      0.118,
+      0.316
+    ]
+  },
+  {
+    "path": "8c514b58-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "96866072-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.454,
+      0.404,
+      0.146,
+      0.333
+    ]
+  },
+  {
+    "path": "8e1a250e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "8fb80b60-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.378,
+      0.273,
+      0.366,
+      0.394
+    ]
+  },
+  {
+    "path": "8ce948a4-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302ba85e-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.542,
+      0.395,
+      0.197,
+      0.249
+    ]
+  },
+  {
+    "path": "93d2b8d0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "96afe38e-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.001,
+      0.015,
+      0.981,
+      0.954
+    ]
+  },
+  {
+    "path": "86ad1506-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302ba9ee-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.604,
+      0.409,
+      0.112,
+      0.219
+    ]
+  },
+  {
+    "path": "8af82f92-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302ba534-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.353,
+      0.403,
+      0.167,
+      0.202
+    ]
+  },
+  {
+    "path": "92ca94a8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "97ae39ac-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.676,
+    "box": [
+      0,
+      0.006,
+      0.975,
+      0.99
+    ]
+  },
+  {
+    "path": "9194e53e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "994876e2-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.998,
+    "box": [
+      0.005,
+      0.017,
+      0.737,
+      0.983
+    ]
+  },
+  {
+    "path": "90c0f17a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30254266-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.997,
+    "box": [
+      0.598,
+      0.43,
+      0.176,
+      0.249
+    ]
+  },
+  {
+    "path": "97c4f96c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffe7280-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.996,
+    "box": [
+      0.643,
+      0.35,
+      0.157,
+      0.279
+    ]
+  },
+  {
+    "path": "95e26eea-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30010b26-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.847,
+    "box": [
+      0.791,
+      0.322,
+      0.203,
+      0.384
+    ]
+  },
+  {
+    "path": "9895d56e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "98ceaf10-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.649,
+      0.197,
+      0.351,
+      0.772
+    ]
+  },
+  {
+    "path": "8dfd5712-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302ba5b6-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.002,
+      0.026,
+      0.468,
+      0.834
+    ]
+  },
+  {
+    "path": "8eaaa32c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "2ffe71fe-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.998,
+    "box": [
+      0,
+      0.021,
+      0.346,
+      0.683
+    ]
+  },
+  {
+    "path": "8d5482b8-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3025f49a-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.617,
+      0.11,
+      0.177,
+      0.512
+    ]
+  },
+  {
+    "path": "8ecab626-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "98912cee-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.947,
+    "box": [
+      0.236,
+      0.049,
+      0.702,
+      0.545
+    ]
+  },
+  {
+    "path": "882a1096-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302542de-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.998,
+    "box": [
+      0.477,
+      0.402,
+      0.161,
+      0.368
+    ]
+  },
+  {
+    "path": "8d0488da-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3023f528-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0,
+      0.023,
+      1.0,
+      0.93
+    ]
+  },
+  {
+    "path": "915a7886-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302f0b52-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.753,
+      0.189,
+      0.246,
+      0.572
+    ]
+  },
+  {
+    "path": "8ac5cbe2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "8ac5cde0-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.458,
+      0.391,
+      0.438,
+      0.443
+    ]
+  },
+  {
+    "path": "89964e72-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "8e4f6bba-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.581,
+      0.017,
+      0.417,
+      0.942
+    ]
+  },
+  {
+    "path": "8859ffe0-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30227536-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.989,
+    "box": [
+      0.482,
+      0.493,
+      0.094,
+      0.068
+    ]
+  },
+  {
+    "path": "8eed9ea2-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "8eeda014-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.0,
+      0.017,
+      0.628,
+      0.971
+    ]
+  },
+  {
+    "path": "8ba5c1ac-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302f0ad0-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.464,
+      0.396,
+      0.133,
+      0.27
+    ]
+  },
+  {
+    "path": "8d5e7a8e-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "302ba7dc-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.62,
+      0.406,
+      0.095,
+      0.206
+    ]
+  },
+  {
+    "path": "8fb8235c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "30293254-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.243,
+      0.419,
+      0.079,
+      0.149
+    ]
+  },
+  {
+    "path": "96cac488-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3023f424-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.001,
+      0.191,
+      0.205,
+      0.781
+    ]
+  },
+  {
+    "path": "969f127a-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "969f1482-21bc-11ea-a13a-137349068a90",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.999,
+    "box": [
+      0.538,
+      0.52,
+      0.143,
+      0.369
+    ]
+  },
+  {
+    "path": "8d28718c-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3022e7fa-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.997,
+    "box": [
+      0.05,
+      0.019,
+      0.504,
+      0.909
+    ]
+  },
+  {
+    "path": "89679988-21bc-11ea-a13a-137349068a90.jpg",
+    "seq": "3022743c-7d42-11eb-8fb5-0242ac1c0002",
+    "label": "loxodonta africana",
+    "source": "loxodonta africana",
+    "light": "night",
+    "confidence": 0.996,
+    "box": [
+      0.485,
+      0.491,
+      0.086,
+      0.07
+    ]
+  }
+]

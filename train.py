@@ -9,12 +9,18 @@ from data import classes, encoder, images, labels, normalize, seeds, split
 from model import Modulator
 
 
-def fit(seed, kind, features, full=False, **options):
-    train, val, _test = split(seed)
+def fit(seed, kind, features, full=False, *, cohort=None, **options):
+    if cohort is None:
+        train, val, _test = split(seed)
+        targets = labels
+    else:
+        if full:
+            raise ValueError("Alternate cohorts use cached features")
+        train, val, targets = cohort
     net = Modulator(kind, len(classes), **options)
-    base = encoder().eval() if full else None
+    base = encoder().to(memory_format=torch.channels_last).eval() if full else None
     loss = nn.CrossEntropyLoss(
-        weight=1 / labels[train].bincount().float(), label_smoothing=0.05
+        weight=1 / targets[train].bincount().float(), label_smoothing=0.05
     )
     opt = torch.optim.AdamW(net.parameters(), lr=0.001, weight_decay=0.0001)
     best = float("inf")
@@ -29,10 +35,18 @@ def fit(seed, kind, features, full=False, **options):
         net.train()
         if tune:
             base.train()
+        if cohort is not None:
+            torch.manual_seed(1000 * seed + epoch)
         for idx in train[torch.randperm(len(train))].split(24):
             opt.zero_grad()
-            f = base(normalize(images(idx))) if tune else features[idx]
-            error = loss(net(f), labels[idx])
+            f = (
+                base(
+                    normalize(images(idx)).contiguous(memory_format=torch.channels_last)
+                )
+                if tune
+                else features[idx]
+            )
+            error = loss(net(f), targets[idx])
             error.backward()
             nn.utils.clip_grad_norm_(
                 [p for g in opt.param_groups for p in g["params"]], 1.0
@@ -43,7 +57,10 @@ def fit(seed, kind, features, full=False, **options):
         net.eval()
         with torch.no_grad():
             f = base.eval()(normalize(images(val))) if tune else features[val]
-            score = loss(net(f), labels[val]).item()
+            score = loss(net(f), targets[val]).item()
+            if full:
+                with open("cache/full_progress.csv", "a") as log:
+                    print(seed, kind, epoch + 1, score, time.time(), sep=",", file=log)
             if score < best:
                 best = score
                 checkpoint = {

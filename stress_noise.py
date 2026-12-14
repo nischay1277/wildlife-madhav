@@ -19,6 +19,8 @@ m.head[1].train()
 test = split(seed)[2]
 results = []
 for path in sorted(Path("cache").glob("*.pt")):
+    if path.name == "md5a.pt":
+        continue
     idx, features = torch.load(path, weights_only=True)
     f = features[torch.searchsorted(idx, test)]
     e = (

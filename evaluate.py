@@ -18,7 +18,11 @@ out.mkdir(parents=True, exist_ok=True)
 torch.set_num_threads(3)
 torch.set_grad_enabled(False)
 records, predictions, resources, folds = [], [], [], []
-cache = {p.stem: torch.load(p, weights_only=True) for p in Path("cache").glob("*.pt")}
+cache = {
+    p.stem: torch.load(p, weights_only=True)
+    for p in Path("cache").glob("*.pt")
+    if p.name != "md5a.pt"
+}
 
 
 def run(models, ids, condition, m, shots, seed):

@@ -1,0 +1,29 @@
+comparison,metric,difference,p
+ResNet-50 quantum minus classical,accuracy,0.016666662693023682,0.25
+ResNet-50 quantum minus classical,ece,-0.008734947443008423,0.8125
+ResNet-50 quantum minus classical,brier,-0.008438045531511281,0.0625
+ResNet-50 quantum minus classical,aurc,-0.0013784222304820998,0.125
+ResNet-50 quantum minus classical,fixed_errors,-0.2,1.0
+DINOv2-S quantum minus classical,accuracy,0.016666650772094727,0.25
+DINOv2-S quantum minus classical,ece,0.006048278510570515,0.5625
+DINOv2-S quantum minus classical,brier,-0.007317161560058588,0.0625
+DINOv2-S quantum minus classical,aurc,-0.002025047875940779,0.0625
+DINOv2-S quantum minus classical,fixed_errors,0.0,1.0
+DINOv2-B quantum minus classical,accuracy,0.011111104488372802,1.0
+DINOv2-B quantum minus classical,ece,-0.0037468791007995383,0.8125
+DINOv2-B quantum minus classical,brier,-0.006708450615406034,0.1875
+DINOv2-B quantum minus classical,aurc,-0.0022831743583083203,0.5
+DINOv2-B quantum minus classical,fixed_errors,-0.2,1.0
+Serengeti MDv5a quantum minus classical,accuracy,0.005882358551025391,1.0
+Serengeti MDv5a quantum minus classical,ece,-0.0031929835677146773,0.3125
+Serengeti MDv5a quantum minus classical,brier,-0.0026950031518936184,0.125
+Serengeti MDv5a quantum minus classical,aurc,0.0028322721947915803,1.0
+Serengeti MDv5a quantum minus classical,fixed_errors,0.0,1.0
+iWildCam v4 quantum minus classical,accuracy,0.0,1.0
+iWildCam v4 quantum minus classical,ece,0.01811254508793352,0.375
+iWildCam v4 quantum minus classical,brier,-0.0006397008895874274,0.4375
+iWildCam v4 quantum minus classical,aurc,-0.0010200829245150206,0.5
+iWildCam v4 quantum minus classical,fixed_errors,0.0,1.0
+Base minus ResNet probe,accuracy,0.016666674613952638,0.5
+Base minus ResNet probe,ece,-0.0128338124603033,0.3125
+Base minus ResNet probe,brier,-0.02102076262235642,0.25
