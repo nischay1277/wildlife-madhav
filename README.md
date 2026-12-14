@@ -6,6 +6,8 @@ Start with the [updated study and conclusions](STUDY.md), [plain-language explan
 
 The extension covers DINOv2-Small and Base, a detector-first pipeline, validation-fitted early stopping, one-pass prediction sets, a second wildlife sample, gate interventions and noise extrapolation. Browse the [comparison table](results/extension/comparison.csv), [paired comparisons](results/extension/paired.csv), and [per-image review decisions](results/extension/b_decisions.csv).
 
+The [regional attention study](PATCH_STUDY.md) compares BioCLIP, DINOv3, and DINOv2 on the same splits with multi-scale attention and adaptive routing.
+
 ## Evidence
 
 | File | Contents |
